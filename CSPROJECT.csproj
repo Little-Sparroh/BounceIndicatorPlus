@@ -2,8 +2,8 @@
 
     <PropertyGroup>
         <TargetFramework>net48</TargetFramework>
-        <AssemblyName>UniversalBounceIndicator</AssemblyName>
-        <Product>UniversalBounceIndicator</Product>
+        <AssemblyName>BounceIndicatorPlus</AssemblyName>
+        <Product>BounceIndicatorPlus</Product>
         <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
         <LangVersion>latest</LangVersion>
         <RestoreAdditionalProjectSources>
@@ -11,7 +11,7 @@
             https://nuget.bepinex.dev/v3/index.json;
             https://nuget.samboy.dev/v3/index.json
         </RestoreAdditionalProjectSources>
-        <RootNamespace>UniversalBounceIndicator</RootNamespace>
+        <RootNamespace>BounceIndicatorPlus</RootNamespace>
     </PropertyGroup>
 
     <ItemGroup>

@@ -1,4 +1,4 @@
-# Universal Bounce Indicator
+# Bounce Indicator Plus
 
 A BepInEx mod for Mycopunk that shows ricochet/bounce prediction lines for any weapon with bounces, with fully configurable colors.
 
@@ -25,7 +25,7 @@ A BepInEx mod for Mycopunk that shows ricochet/bounce prediction lines for any w
 2. The mod will be automatically installed to the correct directory
 
 **Manual Installation**:
-1. Place `UniversalBounceIndicator.dll` in your `<Mycopunk Directory>/BepInEx/plugins/` folder
+1. Place `BounceIndicatorPlus.dll` in your `<Mycopunk Directory>/BepInEx/plugins/` folder
 
 ### Building/Compiling
 
@@ -42,7 +42,7 @@ dotnet build --configuration Release
 
 Access mod settings through the BepInEx configuration file at:
 
-`<Mycopunk Directory>/BepInEx/config/sparroh.universalbounceindicator.cfg`
+`<Mycopunk Directory>/BepInEx/config/sparroh.bounceindicatorplus.cfg`
 
 | Setting | Default | Description |
 |---------|---------|-------------|

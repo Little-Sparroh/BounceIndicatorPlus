@@ -3,9 +3,9 @@ schemaVersion = "0.0.1"
 
 [package]
 namespace = "Sparroh"
-name = "UniversalBounceIndicator"
+name = "BounceIndicatorPlus"
 description = "Shows ricochet/bounce prediction lines for all weapons with bounces, with configurable colors."
-websiteUrl = "https://github.com/Little-Sparroh/UniversalBounceIndicator"
+websiteUrl = "https://github.com/Little-Sparroh/BounceIndicatorPlus"
 containsNsfwContent = false
 
 [package.dependencies]
@@ -17,8 +17,8 @@ readme = "README.md"
 outdir = "build"
 
 [[build.copy]]
-source = "bin/Release/net48/UniversalBounceIndicator.dll"
-target = "BepInEx/plugins/UniversalBounceIndicator.dll"
+source = "bin/Release/net48/BounceIndicatorPlus.dll"
+target = "BepInEx/plugins/BounceIndicatorPlus.dll"
 
 [[build.copy]]
 source = "CHANGELOG.md"

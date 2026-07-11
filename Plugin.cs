@@ -33,8 +33,8 @@ public enum BounceIndicatorColor
 [MycoMod(null, ModFlags.IsClientSide)]
 public class SparrohPlugin : BaseUnityPlugin
 {
-    public const string PluginGUID = "sparroh.universalbounceindicator";
-    public const string PluginName = "UniversalBounceIndicator";
+    public const string PluginGUID = "sparroh.bounceindicatorplus";
+    public const string PluginName = "BounceIndicatorPlus";
     public const string PluginVersion = "1.0.1";
 
     internal static new ManualLogSource Logger;
