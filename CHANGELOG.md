@@ -1,9 +1,17 @@
 # Changelog
 
+## 1.0.2
+
+- Refactor
+- Fixed bounce lines rendering permanently magenta (missing/broken LineRenderer shader)
+- Clone the vanilla BounceShotgun line material when available; safer shader fallbacks otherwise
+- Apply colors via game shader properties (`_BaseColor`, `_Color`, etc.) in addition to vertex colors
+- Purple preset no longer uses pure magenta RGB
+
 ## 1.0.1
 
 - Hot-reload config from disk while the game is running (FileSystemWatcher + debounced reload)
-- Toggling "All Bounce Indicators" off now hides active bounce lines immediately
+- Toggling **Enable Bounce Lines** off now hides active bounce lines immediately
 
 ## 1.0.0
 
